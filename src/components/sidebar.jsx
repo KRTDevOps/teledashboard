@@ -1,3 +1,4 @@
+import React from "react";
 import { sidebarItems } from "../data";
 
 const Icons = {

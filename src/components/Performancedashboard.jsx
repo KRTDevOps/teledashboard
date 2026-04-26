@@ -1,3 +1,4 @@
+import React from "react";
 import { performanceData } from "../data";
 
 const IconSet = {

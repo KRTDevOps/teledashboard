@@ -1,3 +1,4 @@
+import React from "react";
 import { headerData } from "../data";
 
 const BellIcon = () => (
