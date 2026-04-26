@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .dashboard-shell {
+    @apply min-h-screen bg-[#f5f7fb] font-sans text-[#1c1c1c];
+  }
+
+  .dashboard-card {
+    @apply rounded-2xl border border-[#eceef5] bg-white shadow-[0_10px_24px_rgba(17,24,39,0.05)];
+  }
+
+  .sidebar-item {
+    @apply flex items-center justify-between rounded-xl px-3 py-2 text-[15px] font-medium text-[#2b2b2b] transition;
+  }
+
+  .sidebar-item-active {
+    @apply bg-[#f2f6ff] text-[#2e3bf2];
+  }
+
+  .metric-tile {
+    @apply rounded-2xl border border-white/10 bg-white/10 px-5 py-4 text-white backdrop-blur-sm;
+  }
+}
